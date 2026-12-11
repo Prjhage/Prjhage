@@ -185,22 +185,7 @@ Save your student profile once, and let the extension **auto-fill Training & Pla
 ---
 
 
-## 📊 Telemetry (GitHub Stats)
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Prjhage&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4&icon_color=f15bb5&text_color=c9b6ff" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prjhage&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4&text_color=c9b6ff" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Prjhage&theme=tokyonight&hide_border=true&background=0f0c29&ring=00f5d4&fire=f15bb5&currStreakLabel=00f5d4" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prjhage&bg_color=0f0c29&color=00f5d4&line=9b5de5&point=f15bb5&area=true&hide_border=true" />
-</p>
-
----
 
 
 
