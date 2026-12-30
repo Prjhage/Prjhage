@@ -11,7 +11,7 @@ I’m a B.Tech student building web applications and developer tools with JavaSc
 | --- | --- | --- |
 | [VulnFixer](https://github.com/Prjhage/VulnFixer) | Checks Python and Node.js dependencies against OSV advisories and proposes tested upgrades. | FastAPI, LangGraph, React |
 | [Grandel](https://github.com/Prjhage/Grandel) | Lets travelers find nearby stays, pay a booking deposit, and check in with a QR code. | React, Express, MongoDB |
-| [File Intelligence](https://github.com/Prjhage/file-intelligence) | Searches inside PDFs, Word documents, and spreadsheets on Windows using a local index. | Tauri, Python, SQLite FTS5 |
+| [Codebase Knowledge & Debugging Platform](https://github.com/Prjhage/Software-Engineering-Knowledge-Debugging-Platform) | Searches Grandel’s source code and GitHub issues to diagnose API errors and suggest fixes from stack traces. | React, FastAPI, LangChain |
 | [TNP AutoFill](https://github.com/Prjhage/TNP-AutoFill) | Fills campus placement forms in Chrome using details from a saved student profile. | JavaScript, Chrome Extensions API |
 
 ## Open source
